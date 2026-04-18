@@ -1,0 +1,42 @@
+﻿# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+.env
+.pytest_cache/
+*.pth
+*.pt
+.cache/
+
+# Node.js / Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+npm-debug.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Temporary files
+temp_*
+*.tmp
+*.temp
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Secrets
+.secrets/
